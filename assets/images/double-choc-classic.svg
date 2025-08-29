@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFACD"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="48" fill="url(#g)" />
+  <circle cx="950" cy="150" r="90" fill="rgba(255,255,255,0.35)"/>
+  <circle cx="200" cy="700" r="120" fill="rgba(255,255,255,0.2)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#2D2D2D">
+    <text x="60" y="140" font-size="64" font-weight="700">Double Choc Classic</text>
+    <text x="60" y="210" font-size="28">Handcrafted weekly special • Orchid Desserts</text>
+  </g>
+  <g transform="translate(700,380)">
+    <ellipse cx="0" cy="0" rx="260" ry="180" fill="#F7E7CE" stroke="#C58F5B" stroke-width="10"/>
+    <circle cx="-70" cy="-30" r="26" fill="#C58F5B"/>
+    <circle cx="30" cy="20" r="22" fill="#C58F5B"/>
+    <circle cx="100" cy="-40" r="18" fill="#C58F5B"/>
+    <circle cx="-130" cy="40" r="20" fill="#C58F5B"/>
+  </g>
+</svg>

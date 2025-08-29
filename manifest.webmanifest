@@ -1,0 +1,20 @@
+{
+  "name": "Orchid Desserts",
+  "short_name": "Orchid",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F0F4F0",
+  "theme_color": "#DA70D6",
+  "icons": [
+    {
+      "src": "assets/images/vanilla-bean-classic.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/images/double-choc-classic.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+[
+  {
+    "id": "lamington-dream",
+    "name": "Lamington Dream",
+    "price": 5.5,
+    "tagline": "Coconut-dusted chocolate sponge delight.",
+    "description": "Inspired by the Kiwi classic, our Lamington Dream mixes rich chocolate sponge, raspberry jam, and a coconut shower.",
+    "ingredients": [
+      "Wheat flour",
+      "Cocoa",
+      "Butter",
+      "Raspberry jam",
+      "Coconut"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "nutrition": {
+      "kcal": 290,
+      "protein": 5,
+      "carbs": 38,
+      "fat": 12
+    },
+    "image": "assets/images/lamington-dream.svg"
+  },
+  {
+    "id": "hokey-pokey-crunch",
+    "name": "Hokey Pokey Crunch",
+    "price": 6.0,
+    "tagline": "Honeycomb chunks with a caramel hug.",
+    "description": "Caramel dough folded with crunchy hokey pokey pieces and drizzled with white chocolate.",
+    "ingredients": [
+      "Wheat flour",
+      "Butter",
+      "Sugar",
+      "Honeycomb"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 310,
+      "protein": 4,
+      "carbs": 42,
+      "fat": 13
+    },
+    "image": "assets/images/hokey-pokey-crunch.svg"
+  },
+  {
+    "id": "pavlova-swirl",
+    "name": "Pavlova Swirl",
+    "price": 6.5,
+    "tagline": "Crisp edges, marshmallow heart.",
+    "description": "Pavlova-inspired cookie with strawberry coulis and whipped cream frosting.",
+    "ingredients": [
+      "Wheat flour",
+      "Egg white",
+      "Sugar",
+      "Strawberries",
+      "Cream"
+    ],
+    "allergens": [
+      "gluten",
+      "egg",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": 4,
+      "carbs": 44,
+      "fat": 14
+    },
+    "image": "assets/images/pavlova-swirl.svg"
+  },
+  {
+    "id": "feijoa-frost",
+    "name": "Feijoa Frost",
+    "price": 6.5,
+    "tagline": "Bright, tart, very NZ.",
+    "description": "Feijoa curd ripples through a vanilla cookie base with sugared peel.",
+    "ingredients": [
+      "Wheat flour",
+      "Feijoa",
+      "Sugar",
+      "Butter"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": 4,
+      "carbs": 40,
+      "fat": 10
+    },
+    "image": "assets/images/feijoa-frost.svg"
+  },
+  {
+    "id": "manuka-honey-oat",
+    "name": "Manuka Honey Oat",
+    "price": 5.8,
+    "tagline": "Golden manuka sweetness.",
+    "description": "Chewy oat cookie sweetened with NZ manuka honey and sprinkled with toasted oat crumbs.",
+    "ingredients": [
+      "Oats",
+      "Wheat flour",
+      "Butter",
+      "Manuka honey"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": 5,
+      "carbs": 41,
+      "fat": 11
+    },
+    "image": "assets/images/manuka-honey-oat.svg"
+  },
+  {
+    "id": "dark-choc-sea-salt",
+    "name": "Dark Choc Sea Salt",
+    "price": 5.6,
+    "tagline": "Bittersweet with a salty sparkle.",
+    "description": "70% dark chocolate chunks, flaky Marlborough sea salt finish.",
+    "ingredients": [
+      "Wheat flour",
+      "Cocoa",
+      "Butter",
+      "Dark chocolate"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 315,
+      "protein": 5,
+      "carbs": 37,
+      "fat": 15
+    },
+    "image": "assets/images/dark-choc-sea-salt.svg"
+  },
+  {
+    "id": "raspberry-white-choc",
+    "name": "Raspberry White Choc",
+    "price": 5.9,
+    "tagline": "Sweet-tart harmony.",
+    "description": "Freeze-dried raspberries, creamy white chocolate chips, vanilla base.",
+    "ingredients": [
+      "Wheat flour",
+      "Butter",
+      "Sugar",
+      "White chocolate",
+      "Raspberry"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 305,
+      "protein": 4,
+      "carbs": 41,
+      "fat": 12
+    },
+    "image": "assets/images/raspberry-white-choc.svg"
+  },
+  {
+    "id": "salted-caramel-bliss",
+    "name": "Salted Caramel Bliss",
+    "price": 6.2,
+    "tagline": "Glossy caramel ribbon, pinch of salt.",
+    "description": "Buttery cookie filled with molten caramel and finished with sea salt flakes.",
+    "ingredients": [
+      "Wheat flour",
+      "Butter",
+      "Sugar",
+      "Caramel"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 4,
+      "carbs": 43,
+      "fat": 14
+    },
+    "image": "assets/images/salted-caramel-bliss.svg"
+  },
+  {
+    "id": "lemon-curd-kiss",
+    "name": "Lemon Curd Kiss",
+    "price": 5.2,
+    "tagline": "Tangy curd centre.",
+    "description": "Bright lemon curd centre on a buttery shortbread base.",
+    "ingredients": [
+      "Wheat flour",
+      "Butter",
+      "Sugar",
+      "Lemon"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 275,
+      "protein": 3,
+      "carbs": 36,
+      "fat": 11
+    },
+    "image": "assets/images/lemon-curd-kiss.svg"
+  },
+  {
+    "id": "vanilla-bean-classic",
+    "name": "Vanilla Bean Classic",
+    "price": 4.8,
+    "tagline": "Speckled with real vanilla.",
+    "description": "Our everyday favourite with Madagascar vanilla beans.",
+    "ingredients": [
+      "Wheat flour",
+      "Butter",
+      "Sugar",
+      "Vanilla"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": 3,
+      "carbs": 34,
+      "fat": 10
+    },
+    "image": "assets/images/vanilla-bean-classic.svg"
+  },
+  {
+    "id": "double-choc-classic",
+    "name": "Double Choc Classic",
+    "price": 5.0,
+    "tagline": "Two times the cocoa joy.",
+    "description": "Chewy chocolate base packed with milk & dark choc chips.",
+    "ingredients": [
+      "Wheat flour",
+      "Cocoa",
+      "Butter",
+      "Chocolate"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": 4,
+      "carbs": 39,
+      "fat": 12
+    },
+    "image": "assets/images/double-choc-classic.svg"
+  }
+]

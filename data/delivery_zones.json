@@ -1,0 +1,48 @@
+[
+  {
+    "id": "chc-cbd",
+    "name": "Christchurch CBD",
+    "fee": 6.0,
+    "eta": "1-2 hrs",
+    "postcodes": [
+      "8011",
+      "8013"
+    ]
+  },
+  {
+    "id": "riccarton",
+    "name": "Riccarton",
+    "fee": 7.0,
+    "eta": "1-2 hrs",
+    "postcodes": [
+      "8041"
+    ]
+  },
+  {
+    "id": "addington",
+    "name": "Addington",
+    "fee": 7.0,
+    "eta": "1-2 hrs",
+    "postcodes": [
+      "8024"
+    ]
+  },
+  {
+    "id": "merivale",
+    "name": "Merivale",
+    "fee": 7.0,
+    "eta": "1-2 hrs",
+    "postcodes": [
+      "8014"
+    ]
+  },
+  {
+    "id": "fendalton",
+    "name": "Fendalton",
+    "fee": 8.0,
+    "eta": "2 hrs",
+    "postcodes": [
+      "8052"
+    ]
+  }
+]

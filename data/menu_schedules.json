@@ -1,0 +1,41 @@
+{
+  "rotation": {
+    "0": [
+      "lamington-dream",
+      "hokey-pokey-crunch",
+      "pavlova-swirl",
+      "feijoa-frost",
+      "manuka-honey-oat",
+      "dark-choc-sea-salt"
+    ],
+    "1": [
+      "raspberry-white-choc",
+      "salted-caramel-bliss",
+      "lamington-dream",
+      "manuka-honey-oat",
+      "dark-choc-sea-salt",
+      "pavlova-swirl"
+    ],
+    "2": [
+      "feijoa-frost",
+      "hokey-pokey-crunch",
+      "raspberry-white-choc",
+      "salted-caramel-bliss",
+      "dark-choc-sea-salt",
+      "lemon-curd-kiss"
+    ],
+    "3": [
+      "pavlova-swirl",
+      "manuka-honey-oat",
+      "lamington-dream",
+      "raspberry-white-choc",
+      "feijoa-frost",
+      "dark-choc-sea-salt"
+    ]
+  },
+  "classics": [
+    "vanilla-bean-classic",
+    "double-choc-classic",
+    "lemon-curd-kiss"
+  ]
+}

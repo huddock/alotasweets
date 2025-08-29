@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Admin • Orchid Desserts</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <style>
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial; padding:16px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr;} }
+    textarea{width:100%}
+    .pill{padding:.5rem .8rem;border-radius:9999px;border:1px solid rgba(0,0,0,.1);background:white}
+  </style>
+</head>
+<body>
+  <a class="pill" href="../index.html">← Back to shop</a>
+  <h1>Admin — Weekly Menu Scheduler (Demo)</h1>
+  <p class="small">This is a front-end only demo. Data saves locally in your browser. Hook these actions to your real backend later.</p>
+  <div class="grid">
+    <div class="card" style="padding:12px">
+      <h3>Current Rotation (ISO Week % 4)</h3>
+      <div id="rotation"></div>
+    </div>
+    <div class="card" style="padding:12px">
+      <h3>Update Rotation</h3>
+      <label class="kicker">Bucket (0–3)</label>
+      <input id="bucket" value="0" type="number" min="0" max="3"/>
+      <label class="kicker">Product IDs (comma separated)</label>
+      <textarea id="ids" rows="4" placeholder="eg: lamington-dream,hokey-pokey-crunch,..."></textarea>
+      <div style="margin-top:8px;display:flex;gap:8px;justify-content:flex-end">
+        <button class="btn btn-secondary" id="btnLoad">Load</button>
+        <button class="btn btn-primary" id="btnSave">Save</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    let schedules, productsById;
+    async function init(){
+      const [sRes,pRes] = await Promise.all([
+        fetch("../data/menu_schedules.json"), fetch("../data/products.json")
+      ]);
+      schedules = await sRes.json();
+      const products = await pRes.json();
+      productsById = Object.fromEntries(products.map(p=>[p.id,p]));
+      renderRotation();
+      document.getElementById("btnSave").onclick = saveBucket;
+      document.getElementById("btnLoad").onclick = loadBucket;
+    }
+    function renderRotation(){
+      const wrap = document.getElementById("rotation");
+      wrap.innerHTML = "";
+      Object.entries(schedules.rotation).forEach(([k,arr])=>{
+        const ul = document.createElement("ul");
+        ul.className = "small";
+        (arr||[]).forEach(id=>{
+          const li = document.createElement("li");
+          const p = productsById[id]; li.textContent = p? `${id} — ${p.name}`: id;
+          ul.appendChild(li);
+        });
+        const card = document.createElement("div");
+        card.className = "card"; card.style.padding = "8px"; card.style.marginBottom = "8px";
+        card.innerHTML = `<strong>Bucket ${k}</strong>`;
+        card.appendChild(ul);
+        wrap.appendChild(card);
+      });
+    }
+    function loadBucket(){
+      const b = String(parseInt(document.getElementById("bucket").value,10));
+      const ids = (schedules.rotation[b]||[]).join(",");
+      document.getElementById("ids").value = ids;
+    }
+    async function saveBucket(){
+      const b = String(parseInt(document.getElementById("bucket").value,10));
+      const ids = document.getElementById("ids").value.split(",").map(s=>s.trim()).filter(Boolean);
+      schedules.rotation[b] = ids;
+      // Save to localStorage (frontend demo)
+      localStorage.setItem("orchid_rotation_override", JSON.stringify(schedules.rotation));
+      alert("Saved locally. Reload the shop to see changes.");
+      renderRotation();
+    }
+    window.addEventListener("load", init);
+  </script>
+</body>
+</html>
